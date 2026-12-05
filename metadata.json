@@ -1,0 +1,6 @@
+{
+  "name": "Hệ Thống Ôn Tập Trắc Nghiệm Tin Học Thông Minh",
+  "description": "Nền tảng ôn tập và kiểm tra trắc nghiệm môn Tin học dành cho giáo viên và học sinh từ Tiểu học đến THPT với chế độ Luyện tập, Kiểm tra, phân tích chủ đề và quản lý ngân hàng câu hỏi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
